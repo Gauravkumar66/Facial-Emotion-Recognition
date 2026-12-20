@@ -2,6 +2,15 @@
 
 An AI-powered Facial Emotion Recognition application built using Deep Learning, TensorFlow, OpenCV and Streamlit.
 
+## 🚀 Live Demo
+
+Try the application here:
+
+👉 **[EmotiScan AI – Open Live Application](https://facial-emotion-recognition-eq6wjbaylnw7algouxvt9c.streamlit.app/)**
+
+Upload a facial image or capture a photo to explore the seven emotion categories using our Custom CNN model.
+
+
 ## Overview
 
 EmotiScan AI analyzes facial images and predicts one of seven facial expression categories using a trained Custom Convolutional Neural Network (CNN).
